@@ -1,0 +1,36 @@
+Welcome In GCS Call WK-47
+Hi Martin ,Hi Team
+
+Nothing much to update about first 3 topics as last Confluence Administration team has been deployed
+Given RC Version by Raytion team But Still We Facing Same Issues.
+I mean It's Still Failling during the GetGlobelACL Phase while we Start Crowl
+I Shared Raytion team Finding to Our Confluence Administration team
+basically Raytion Mentioned -Plugin is installed proper. 
+but They have To Install Connector Package and Test them.
+So I already infrom to Our Confluence team let's see
+as you are also in mail Chain.
+
+
+About Github To Gitlab Migration
+
+It's in progress Before Doing final Migration
+We Currently validating all git Operations
+Like We can able to Clone/pull/push in gitlab or not
+Once this final validation is completed successfully, 
+we will ready to proceed with the Final Migration without any risk.
+Now we facing Connection timeout while we are trying to Clone Repostotry.
+and i have raised Qurey in GitLab group and Waiting for response.
+
+LumApps
+Hope you gonna through this Documents
+basically I mentioned our Understanding of Our Rueqrments
+and about Current Status and about next Action.
+So Now We are trying to Understand LumApps Integration
+and also We are trying to Evaluate Google Cloud Search Integration.
+
+
+Airbus Open Wiki
+1.We have Review Connector Logs and Error Messages - but we Didn't get any thing
+maybe bacuse of old Logs
+2.We have to Start Fresh Full Crowl and then we have to verify
+3.Finally We have to Rebuild Option That We can do.
