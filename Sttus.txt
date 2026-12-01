@@ -1,0 +1,45 @@
+Welcome In GCS Call WK-48
+Hi Martin ,Hi Team
+
+About:Confluence Connector Upgrade and Consistency Validation
+
+Today We Got response From our Confluence Administration team and They Mentioned test from your Side 
+so based on that we have Started Val testing from our Side and meanwhile We have Generated jar file 
+Successfully and next We have to daeploy same generated jar file.If Evrything work fine then we are good 
+Otherwaise we have inform sam to our adminstration Team.
+
+
+
+About: GitHub Security Alert Remediation
+That is COmpleted Successfully, and for future I have Created one Document Related to Same Like how Can you Handle
+Security Alert and That Document i will Share With you today end of the day.
+
+
+About:Confluence Index Count Optimization
+Still It's on hold because of GetGlobelACL issues Once it's Fixed Then Only We Procceed I mean Will Crowl
+and Check Indiex.
+
+
+About Github To Gitlab Migration
+We are Still Waiting for Response By Gitlab team 
+As last We are Facing Login Issues I mean When i was trying to clone 
+at that time It's asking for Authenticatiction and when i  
+was Trying to login using token or Password it's Showing Authentication fail
+So based on that We have raise same in Gitlab gorup.
+
+About:LumApps
+
+initial we have confirmed that it supports categorized search results (Media, Content, Communities, and People),
+and It's providing improved search navigation while continuing to leverage Google Cloud Search as the backend.
+
+And Now we are trying to Check 
+repository-based segmentation
+Google Cloud Search integration, permissions and so on.
+
+About Open-Wiki
+
+initial we have confirmed that Airbus Hub Search is successfully indexing active Airbus open Wiki content and supporting search-to-source navigation. We identified that the Jabber article, deleted on 14-Nov-2025, still appears in Airbus Hub search results,So it's indicating a potential deleted-content synchronization or stale-index issue.
+
+And Now we are trying to Check 
+additional deleted AOW pages
+review crawl history and connector logs
