@@ -1,0 +1,32 @@
+Welcome In GCS Call WK-49
+Hi Martin ,Hi Team
+
+About:Confluence Connector Upgrade and Consistency Validation
+After Getting confirmation about plugin  deployement Successfully 
+from our Confluence Administration team
+then I have Connected With the Raytion Team and they Provided one Installation User Guide 
+and also mentioned if need then Shedule call..
+So Now we are going through that document and will try to same as mentioned if we face any issues then we will conduct a call with Raytion Team.
+
+
+About:Confluence Index Count Optimization
+Still It's on hold because of GetGlobelACL issues Once it's Fixed Then Only We Procceed I mean Will start Crowl
+and Check Indiex.
+
+
+About Github To Gitlab Migration
+So that is Completed Now Even I Validated
+repository and Git Access and both are Working as Explacted 
+and now GitHub GCS repository has been archived and readable-only,
+while the GitLab repository is accessible and fully operational.
+as you Got Mail Notification about Migration.
+
+About:LumApps
+
+It is in Progress, Currently we are trying to find whether LumApps can show search results in separate sections such as Confluence, ServiceNow, Airbus Open Wiki, Google Drive, and Google Sites instead of displaying everything in one place.
+
+About Open-Wiki
+
+It is in Progress, Currently we are trying to find whether deleted  Airbus Open Wiki pages are being removed correctly from Airbus Hub Search, or if some deleted pages are still appearing in the search results.
+
+We will Share Finding Documnets Once It's Completed.
