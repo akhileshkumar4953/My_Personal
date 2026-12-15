@@ -1,0 +1,32 @@
+Welcome In GCS Call WK-50
+Hi Martin ,Hi Team
+
+About:Confluence Connector Upgrade and Consistency Validation
+Now It's Completed, I mean It Working as Expected after build and Deployed Successfully using new Plugin.
+and crawl also completed Successfully. We have also verified that the Connector UI displays new version 
+Hope You Got That mail where i attached Screenshot of Connector UI and Mentioned It's Working as expected.
+
+
+About:Confluence Index Count Optimization
+Now I Make it In-Progress Privously It was on Hold because of Plugin Issues That we Resolved
+and Now we are good to procceedd furture Validation Related to Index Count Optimization
+Hope You remeber This Topic I added Becuase of Privously we are getting more then 1 Million indexes(10 Lakhs)
+That was Breaching(Breaking) the licence limitation.
+So We try validate wthere Still It's exiting or it's Resolved.
+--------------------------------------------------------------------------------------------
+If Im Talking Mentioned below RND Topic Related to LumApps & Airbus Open Wiki
+So I Didn't get, last Week because of Conflunece Conneetor, in that
+we did build and deployement and fixed crawl Issues  so It Took Time 
+
+But This week i will give my 100% effort, and will try to get Final Conclution as these topic
+as we don't have other pendding task so i can give my 100% time time one these 2 Topic.
+-----
+About:LumApps
+
+It is in Progress, Currently we are trying to find whether LumApps can show search results in separate sections such as Confluence, ServiceNow, Airbus Open Wiki, Google Drive, and Google Sites instead of displaying everything in one place.
+
+About Open-Wiki
+
+It is in Progress, Currently we are trying to find whether deleted  Airbus Open Wiki pages are being removed correctly from Airbus Hub Search, or if some deleted pages are still appearing in the search results.
+
+We will Share Finding Documnets Once It's Completed.
