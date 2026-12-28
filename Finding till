@@ -1,0 +1,23 @@
+Hi Team,
+
+Security verification is currently in progress for all three repositories: GCS-Connectors, GCP (Diagram.net) and Addon Related Repository.
+
+Completed so far:
+
+- Verified repository access and reviewed files, branches, commits and members.
+- Checked available pipeline and CI/CD configurations for GCS-Connectors.
+- Reviewed GCP security settings, Dependabot alerts (41 open, 5 closed) and GitHub Actions secrets. No secrets are currently listed in the sections reviewed.
+- Identified that GCP's security policy is not configured.
+
+Pending:
+
+- Complete security checks for all three repositories.
+- Verify Default and Generic Secret Scanning alerts and Push Protection.
+- Confirm whether any exposed credentials require remediation.
+- Coordinate with administrators wherever additional permissions are required.
+
+Overall Status: In Progress
+
+I will share the final findings and required actions once the remaining verification is completed.
+
+Thanks.
